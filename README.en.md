@@ -16,11 +16,7 @@ For example, if urban parks are cooler, what observations would distinguish shad
 
 [Quick start](#quick-start) · [Examples](#examples) · [Limits](#limits) · [References](#references)
 
-<p align="center">
-  <img alt="License MIT" src="https://img.shields.io/badge/License-MIT-1F5E4A?style=for-the-badge">
-  <img alt="Hosts Codex and Claude Code" src="https://img.shields.io/badge/Hosts-Codex%20%7C%20Claude%20Code-D9A441?style=for-the-badge">
-  <img alt="Status Active Development" src="https://img.shields.io/badge/Status-Active%20Development-6B8F71?style=for-the-badge">
-</p>
+MIT · Codex / Claude Code · Active development
 
 </div>
 
@@ -222,19 +218,8 @@ These sources inform the methods used by this skill.
 
 ## About the author
 
-<p align="center">
-  <a href="https://raw.githubusercontent.com/Rimagination/easygee/main/assets/readme/author-card.webp"><img src="https://raw.githubusercontent.com/Rimagination/easygee/main/assets/readme/author-card.webp" width="800" alt="Contact card for 川柏同学 with GitHub handle Rimagination and a WeChat QR code. Open the full-size image."></a>
-</p>
+[川柏同学 (Rimagination)](https://github.com/Rimagination)
 
 ## Star History
-
-<p align="center">
-  <a href="https://www.star-history.com/?repos=Rimagination%2Fgood-question&amp;type=date&amp;legend=top-left">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=Rimagination%2Fgood-question&amp;type=date&amp;legend=top-left&amp;theme=dark">
-      <img src="https://api.star-history.com/svg?repos=Rimagination%2Fgood-question&amp;type=date&amp;legend=top-left&amp;theme=light" width="720" alt="GitHub star history for Rimagination/good-question">
-    </picture>
-  </a>
-</p>
 
 [Open the interactive Star History chart](https://www.star-history.com/?repos=Rimagination%2Fgood-question&type=date&legend=top-left)

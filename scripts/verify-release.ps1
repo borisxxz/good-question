@@ -172,6 +172,7 @@ finally {
 
 Require-File "SKILL.md"
 Require-File "README.md"
+Require-File "README.en.md"
 Require-File "LICENSE"
 Require-File "references\domain-brief-template.md"
 Require-File "references\editor-desk-reject.md"
@@ -188,8 +189,10 @@ Require-Text "SKILL.md" 'Information Sufficiency Gate' "information sufficiency 
 Require-Text "SKILL.md" 'enhanced retrieval' "enhanced-retrieval requirement"
 Require-Text "SKILL.md" 'references/first-principles-lens\.md' "first-principles lens reference"
 Require-Text "SKILL.md" 'references/source-audit\.md' "source-audit reference"
-Require-Text "README.md" 'Quick Start' "quick-start section"
+Require-Text "README.md" '(?m)^##[ \t]+\u5feb\u901f\u5f00\u59cb[ \t]*\r?$' "Chinese quick-start heading"
+Require-Text "README.en.md" '(?m)^##[ \t]+Quick Start[ \t]*\r?$' "English quick-start heading"
 Require-Text "README.md" 'docs/field-playbooks\.md' "field playbook entry"
+Require-Text "README.en.md" 'docs/field-playbooks\.md' "field playbook entry"
 Require-Text "evals\pressure-cases.md" 'Case 31: Unfamiliar Domain Requires Enhanced Retrieval' "enhanced-retrieval pressure case"
 
 if ($Level -in @("beta", "broad", "mature")) {
@@ -243,6 +246,7 @@ if ($Level -eq "mature") {
 
 Check-LocalMarkdownReferences "SKILL.md"
 Check-LocalMarkdownReferences "README.md"
+Check-LocalMarkdownReferences "README.en.md"
 Check-LocalMarkdownReferences "CONTRIBUTING.md"
 Check-LocalMarkdownReferences "docs\release-checklist.md"
 Check-LocalMarkdownReferences "docs\mature-release-operating-model.md"
